@@ -51,7 +51,7 @@ curl -s http://localhost:8080/links
 - [ADR 0001 (Go/gRPC)](docs/decisoes/0001-servico-go-extrator.md) |
   [ADR 0002 (Neon/Secrets)](docs/decisoes/0002-implantacao-e-servico-go.md)
 - [Arquitetura Mobile](docs/arquitetura.md) | [Uso de IA](docs/uso-de-ia.md)
-- **Video Web II (Sprint 2):** [Pasta no Google Drive](https://drive.google.com/drive/folders/1sX-TwyBOwx-zdl6QB4WYTI3mhQcRnG-P?usp=drive_link)
-- **Video Mobile (Sprint 2):** [Pasta no Google Drive](https://drive.google.com/drive/folders/1sX-TwyBOwx-zdl6QB4WYTI3mhQcRnG-P?usp=drive_link)
+- **Video Web II (Sprint 2):** [Drive](https://drive.google.com/drive/folders/1sX-TwyBOwx-zdl6QB4WYTI3mhQcRnG-P?usp=drive_link) | [Guia](docs/demonstracao-sprint2.md#2-video-web-ii-sprint-2)
+- **Video Mobile (Sprint 2):** [Drive](https://drive.google.com/drive/folders/1sX-TwyBOwx-zdl6QB4WYTI3mhQcRnG-P?usp=drive_link) | [Guia](docs/demonstracao-sprint2.md#1-video-mobile-sprint-2)
 - [Video Sprint 1](docs/demonstracao-video.md) | `docs/relatorio-tecnico.html`
 - **CI:** `.github/workflows/ci.yml` (Android, Backend, Proto/Go e Docker).
